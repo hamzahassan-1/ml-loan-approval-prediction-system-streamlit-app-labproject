@@ -29,21 +29,21 @@ education = st.selectbox("Education", ["graduate", "not graduate"])
 
 self_employed = st.selectbox("Self Employed", ["no", "yes"])
 
-income_annum = st.number_input("Enter Annual Income", min_value=0, max_value=10000000, value=5000000)
+income_annum = st.number_input("Enter Annual Income", min_value=0, max_value=10000000, value=5000000, step=50000)
 
-loan_amount = st.number_input("Enter Loan Amount", min_value=0, max_value=40000000, value=10000000)
+loan_amount = st.number_input("Enter Loan Amount", min_value=0, max_value=40000000, value=10000000, step=50000)
 
-loan_term = st.number_input("Enter Loan Term (years)", min_value=1, max_value=20, value=10)
+loan_term = st.number_input("Enter Loan Term (years)", min_value=1, max_value=20, value=10, step=1)
 
-cibil_score = st.number_input("Enter CIBIL Score", min_value=300, max_value=900, value=650)
+cibil_score = st.number_input("Enter CIBIL Score", min_value=300, max_value=900, value=650, step=10)
 
-residential_assets_value = st.number_input("Enter Residential Assets Value", min_value=0, max_value=50000000, value=5000000)
+residential_assets_value = st.number_input("Enter Residential Assets Value", min_value=0, max_value=50000000, value=5000000, step=100000)
 
-commercial_assets_value = st.number_input("Enter Commercial Assets Value", min_value=0, max_value=50000000, value=2000000)
+commercial_assets_value = st.number_input("Enter Commercial Assets Value", min_value=0, max_value=50000000, value=2000000, step=100000)
 
-luxury_assets_value = st.number_input("Enter Luxury Assets Value", min_value=0, max_value=50000000, value=2000000)
+luxury_assets_value = st.number_input("Enter Luxury Assets Value", min_value=0, max_value=50000000, value=2000000, step=100000)
 
-bank_asset_value = st.number_input("Enter Bank Asset Value", min_value=0, max_value=50000000, value=3000000)
+bank_asset_value = st.number_input("Enter Bank Asset Value", min_value=0, max_value=50000000, value=3000000, step=100000)
 
 total_assets = residential_assets_value + commercial_assets_value + luxury_assets_value + bank_asset_value
 

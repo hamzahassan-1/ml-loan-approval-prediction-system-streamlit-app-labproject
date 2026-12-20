@@ -1,6 +1,6 @@
 streamlit
-scikit-learn
-xgboost
-joblib
-pandas
-numpy
+joblib==1.5.3
+numpy==2.5.1
+pandas==3.0.3
+scikit-learn==1.9.0
+xgboost==3.4.0
