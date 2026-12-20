@@ -34,7 +34,7 @@ The project uses a public loan approval dataset from Kaggle (`loan_approval_data
 | `loan_stacking_model.joblib` | Trained stacking model |
 | `scaler.joblib` | Fitted scaler used before prediction |
 | `feature_columns.joblib` | Column order the model expects |
-| `loan_app.py` | Streamlit app |
+| `app.py` | Streamlit app |
 | `requirements.txt` | Package versions used for the project |
 | `test_data.csv` | Sample applicants with true labels, for testing the app |
 
