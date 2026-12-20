@@ -42,7 +42,7 @@ The project uses a public loan approval dataset from Kaggle (`loan_approval_data
 
 ```bash
 pip install -r requirements.txt
-streamlit run loan_app.py
+streamlit run app.py
 ```
 
 Then open the address Streamlit prints, usually `http://localhost:8501`.
